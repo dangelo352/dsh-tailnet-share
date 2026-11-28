@@ -1,0 +1,7 @@
+- insert:
+    - id: dsh-desktop-share
+      name: dsh-desktop-share
+      inject: [connection]
+      config:
+        tailnetHost: your-device.your-tailnet.ts.net
+        outputPath: 'C:/PATH/TO/PRIVATE-PROFILE/dsh-share.url'

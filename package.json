@@ -1,0 +1,27 @@
+{
+  "name": "dsh-desktop-share",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Open the same Windows DSH desktop host in a phone browser through authenticated Tailscale Serve.",
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dangelo352/dsh-tailnet-share.git"
+  },
+  "homepage": "https://github.com/dangelo352/dsh-tailnet-share#readme",
+  "bugs": {
+    "url": "https://github.com/dangelo352/dsh-tailnet-share/issues"
+  },
+  "license": "MIT",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  }
+}
